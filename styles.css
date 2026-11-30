@@ -44,6 +44,10 @@ h1,h2,h3,p{margin-top:0}
 /* hero */
 .hero{padding:56px 0 56px}
 .hero__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center}
+.hero__me{display:flex;align-items:center;gap:16px;margin:0 0 22px}
+.hero__me img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 14%;border:3px solid var(--paper);box-shadow:0 0 0 2px var(--gold),0 8px 22px rgba(20,35,58,.14);flex:none}
+.hero__me figcaption{display:flex;flex-direction:column;font-size:14px;color:var(--muted);line-height:1.35}
+.hero__me b{font:700 17px/1.2 var(--font-display);color:var(--ink)}
 .hero__h1{font:700 clamp(32px,4.4vw,62px)/1.04 var(--font-display);letter-spacing:-.04em;margin:0 0 26px;text-wrap:balance;overflow-wrap:anywhere}
 .hero__lead{font-size:clamp(17px,1.6vw,20px);max-width:35em;margin:0 0 32px;color:#2b3b52}
 .hero__cta{display:flex;flex-wrap:wrap;gap:14px}
