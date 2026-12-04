@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Карточки на Яндекс Картах, 2ГИС и Google | Юлия Белослудцева</title>
+<meta name="theme-color" content="#F3F6F8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Golos+Text:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F8;--paper:#FFFFFF;--ink:#14233A;--mut:#55657A;--line:#D5DCE5;--acc:#1E7F74;--accs:#DCEEEA;--acci:#15605A;--ok:#17834a;--okbg:#e6f5ec;--fd:'Inter Tight','Golos Text',system-ui,sans-serif;--ft:'Golos Text','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--ft);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar__in{max-width:760px;margin:0 auto;padding:10px 18px;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar__brand{font:700 17px/1.2 var(--fd);letter-spacing:-.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.bar__brand small{display:block;font:500 12.5px/1.3 var(--ft);color:var(--mut)}
+.bar a.go{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.wrap{max-width:760px;margin:0 auto;padding:30px 18px 60px}
+.kick{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--accs);color:var(--acci);font-weight:600;font-size:13.5px}
+h1{font:800 clamp(28px,7vw,44px)/1.08 var(--fd);letter-spacing:-.03em;margin:14px 0 14px;overflow-wrap:anywhere;text-wrap:balance}
+h2{font:700 clamp(21px,5vw,27px)/1.2 var(--fd);letter-spacing:-.02em;margin:44px 0 12px;text-wrap:balance}
+h3{font:700 17.5px/1.3 var(--fd);margin:0 0 8px}
+p{margin:0 0 10px}.lead{font-size:18px;color:var(--ink)}
+.mut{color:var(--mut);font-size:15px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0}
+.toc a{font-size:14px;padding:7px 13px;border-radius:99px;background:var(--paper);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.card>*:last-child{margin-bottom:0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 44px;margin:0;overflow-wrap:anywhere}
+.steps li:last-child{padding-bottom:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accs);color:var(--acci);font-weight:800;display:grid;place-items:center;font-size:14px}
+.tx{white-space:pre-line;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0 0;font-size:16px;overflow-wrap:anywhere}
+.cp{margin-top:8px;min-height:44px;padding:9px 18px;border-radius:12px;border:1px solid var(--acc);background:var(--paper);color:var(--acc);font:600 15px var(--ft);cursor:pointer}
+.cp:hover{background:var(--accs)}.cp.ok{background:var(--okbg);border-color:#a9dbbd;color:var(--ok)}
+.tbl{width:100%;border-collapse:collapse;font-size:15.5px}
+.tbl td{padding:10px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
+.tbl tr:last-child td{border-bottom:0}
+.pl{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--acci);margin-bottom:4px}
+.tip{background:var(--accs);border-radius:14px;padding:12px 16px;margin:10px 0 0;font-size:15.5px}
+ul.dots{padding-left:20px;margin:0}ul.dots li{margin-bottom:6px}
+.grid2 h3{margin-top:4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:420px){.wrap{padding:24px 14px 48px}.card{padding:15px}.bar a.go{padding:8px 12px;font-size:14px}}
+@media print{.bar,.cp{display:none!important}body{background:#fff}}
+</style>
+
+</head>
+<body>
+<header class="bar"><div class="bar__in"><a class="bar__brand" href="./">Юлия Белослудцева<small>карточки на картах</small></a><a class="go" href="./">На сайт</a></div></header>
+<main class="wrap">
+<span class="kick">Яндекс Карты · 2ГИС · Google</span>
+<h1>Карточки на картах: инструкция и готовые тексты</h1>
+<p class="lead">Многие ищут брокера по новостройкам прямо на картах: открывают Яндекс или 2ГИС, смотрят карточки, отзывы и фото. Бесплатная карточка ставит вас в этот поиск рядом с сайтом.</p>
+<p class="lead">Ниже по шагам, как завести карточку в Яндекс Бизнесе, 2ГИС и Google, и все тексты, которые туда нужно вставить. У каждого текста есть кнопка «Скопировать». Если карточка у вас уже где-то есть, не заводите вторую, а обновите существующую. На всё уйдёт 15-20 минут.</p>
+<nav class="toc" aria-label="Разделы"><a href="#how">Как завести</a><a href="#name">Название и рубрики</a><a href="#desc">Описание</a><a href="#svc">Услуги и цены</a><a href="#posts">Публикации</a><a href="#rev">Ответы на отзывы</a><a href="#photo">Фото</a></nav>
+<section id="how"><h2>1. Как завести карточку</h2>
+<div class="card"><h3>Яндекс Карты (через Яндекс Бизнес)</h3><ol class="steps"><li>Откройте business.yandex.ru, войдите в свой Яндекс-аккаунт и нажмите «Добавить организацию».</li><li>Название и рубрики возьмите из раздела 2 ниже.</li><li>Адрес: если вы встречаетесь с клиентами в Казани по постоянному адресу, впишите ваш адрес. Если работаете онлайн, выберите вариант без адреса (организация работает онлайн) и укажите город Казань и работу по всей России.</li><li>Телефон: +7 960 056-20-19, как на сайте. Часы работы впишите ваши реальные.</li><li>Сайт: https://juliabroker.ru. В соцсети добавьте ВКонтакте vk.ru/juliabel80, канал в MAX и Telegram @julia_broker08.</li><li>Описание вставьте полное из раздела 3, услуги и цены из раздела 4.</li><li>Загрузите 5-7 фото из раздела 7 и выложите первую публикацию из раздела 5.</li><li>Яндекс подтвердит, что карточка ваша, звонком или кодом. После проверки карточка появится в поиске.</li></ol></div>
+<div class="card"><h3>2ГИС</h3><ol class="steps"><li>Откройте account.2gis.com и нажмите «Добавить организацию».</li><li>Название, рубрики, телефон и сайт те же, что в Яндексе. Описание полное из раздела 3.</li><li>2ГИС показывает только организации с реальным адресом, куда можно прийти. Если постоянного места встреч в Казани нет, этот шаг можно пропустить: для онлайн-работы хватит Яндекса и Google.</li><li>2ГИС проверяет данные звонком, держите телефон рядом.</li></ol></div>
+<div class="card"><h3>Google (Google Бизнес-профиль)</h3><ol class="steps"><li>Откройте business.google.com, войдите в Google-аккаунт и нажмите «Добавить компанию».</li><li>Название из раздела 2, основная и дополнительные категории оттуда же.</li><li>На вопрос, принимаете ли вы клиентов по адресу, ответьте «нет», если работаете онлайн. Зону обслуживания укажите: Казань и Россия.</li><li>Телефон +7 960 056-20-19 и сайт https://juliabroker.ru.</li><li>В описание вставьте полное описание из раздела 3. Услуги добавьте из раздела 4.</li><li>Подтвердите профиль так, как предложит Google: кодом по телефону, почте или коротким видео.</li></ol></div>
+<p class="tip">Везде пишите одинаковые название, телефон и сайт: карты сверяют данные между собой, и совпадение повышает доверие к карточке.</p>
+</section>
+<section id="name"><h2>2. Название и рубрики</h2>
+<div class="card"><span class="pl">Название, одинаковое на всех площадках</span><div class="tx">Юлия Белослудцева</div><button type="button" class="cp">Скопировать</button><p class="mut" style="margin-top:10px">Для частного специалиста название карточки это ваше имя. Слова вроде «инвестиции в недвижимость» в название не добавляйте: карты за это скрывают карточку. Специализацию покажут рубрики и описание.</p></div>
+<div class="card"><span class="pl">Яндекс Карты</span><div class="tx">Агентство недвижимости
+Риелторские услуги
+Земельные участки</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">2ГИС</span><div class="tx">Агентства недвижимости
+Риелторские услуги</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Google</span><div class="tx">Агентство недвижимости (основная)
+Риелтор
+Консультант по недвижимости</div><button type="button" class="cp">Скопировать</button></div>
+<p class="mut">Рубрики выбираются из списка площадки: начните вводить название и выберите ближайшую подсказку. Первой ставьте «Агентство недвижимости».</p>
+</section>
+<section id="desc"><h2>3. Описание</h2>
+<div class="card"><span class="pl">Короткое, 168 знаков</span><p class="mut">Для Google (первые строки описания), для поля «Коротко о компании» и подписи в соцсетях.</p><div class="tx">Инвест-брокер по новостройкам из Казани, онлайн по всей России. Подбираю новостройки, паркинги, кладовые и участки под вашу цель и сумму. Разбор и консультация 1 000 ₽.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Полное, 820 знаков</span><p class="mut">Для поля «Описание» в Яндекс Бизнесе и 2ГИС.</p><div class="tx">Я Юлия Белослудцева, инвест-брокер по новостройкам. Живу в Казани, работаю с клиентами по всей России онлайн.
+
+Подбираю инвест-предложения под каждого клиента: новостройки в разных городах, микроинвестиции, паркинги, кладовые и земельные участки. Помогаю разобраться, как получить 1 гектар земли, который государство предлагает гражданам России бесплатно.
+
+Начать можно с небольших сумм. Если нет денег на первоначальный взнос, разберём и такие варианты. Моя миссия: создание и наращивание семейного капитала на недвижимости, начиная с небольших сумм.
+
+Первый шаг: разбор и индивидуальная консультация, 1 000 ₽. Смотрим, где вы сейчас и чего хотите, я подбираю варианты, решение принимаете вы. Доход не обещаю: каждый вариант разбираем отдельно.
+
+Есть реферальная программа: вознаграждение за рекомендацию от 50 тысяч ₽.</div><button type="button" class="cp">Скопировать</button></div>
+</section>
+<section id="svc"><h2>4. Услуги и цены</h2><div class="card">
+<p class="mut">Цены только те, что вы назвали сами и что стоят на сайте. Где цены нет, услуга идёт без цены: так и вставляйте.</p>
+<table class="tbl"><tr><td>Разбор и индивидуальная консультация</td><td>1 000 ₽</td></tr><tr><td>Подбор новостроек по всей России</td><td></td></tr><tr><td>Микроинвестиции в недвижимость</td><td></td></tr><tr><td>Паркинги и кладовые</td><td></td></tr><tr><td>Подбор земельных участков</td><td></td></tr><tr><td>Помощь в получении 1 гектара земли</td><td></td></tr><tr><td>Реферальная программа</td><td></td></tr></table>
+</div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Разбор и индивидуальная консультация
+Цена: 1 000 ₽
+Разбираем вашу ситуацию и цель, подбираю инвест-предложения под вас. Онлайн из любого города.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Подбор новостроек по всей России
+Подбор и продажа новостроек в разных городах, онлайн.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Микроинвестиции в недвижимость
+Варианты для тех, кто хочет начать с небольшой суммы.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Паркинги и кладовые
+Небольшие объекты, с которых удобно входить в тему недвижимости.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Подбор земельных участков
+Подбор участков и разбор условий.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Помощь в получении 1 гектара земли
+Гектар, который государство предлагает гражданам России бесплатно. Условия разбираем на консультации.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Услуга</span><div class="tx">Реферальная программа
+Вознаграждение за рекомендацию, от 50 тысяч ₽. Условия расскажу лично.</div><button type="button" class="cp">Скопировать</button></div>
+</section>
+<section id="posts"><h2>5. Первые публикации</h2><p class="mut">В Яндекс Бизнесе это раздел «Публикации», в 2ГИС «Новости», в Google «Добавить обновление». Первую выложите сразу, остальные раз в неделю.</p>
+<div class="card"><span class="pl">Публикация 1</span><h3>Как начать вкладывать в недвижимость с небольшой суммы</h3><div class="tx">Многие думают, что недвижимость начинается с квартиры и большого первого взноса. Но вход может быть меньше.
+
+Я выстраиваю путь шаг за шагом: микроинвестиции, кладовая, паркинг, земельный участок, новостройка. Небольшие регулярные шаги вместо одного большого рывка, а сумма и темп ваши.
+
+С чего начать: с разбора и индивидуальной консультации за 1 000 ₽. Посмотрим, где вы сейчас и чего хотите, и я подберу варианты под вашу сумму. Работаю онлайн из любого города.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Публикация 2</span><h3>Нет денег на первоначальный взнос? Варианты есть</h3><div class="tx">Это самое частое «но», которое я слышу. И не всегда оно означает «рано».
+
+Начинать можно с небольших объектов: паркингов, кладовых, микроинвестиций. Есть и предложения новостроек без первоначального взноса: условия таких вариантов я разбираю подробно, чтобы вы видели всю картину, а не только рекламу.
+
+Напишите мне или запишитесь на разбор за 1 000 ₽: посчитаем, что реально под вашу ситуацию.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Публикация 3</span><h3>1 гектар земли бесплатно: разберём, как получить</h3><div class="tx">Государство предлагает гражданам России получить гектар земли бесплатно. Я помогаю разобраться, как это сделать, и подсказываю, с чего начать.
+
+Условия разбираем на консультации: у каждого своя ситуация и свои цели.
+
+А если вам самим это пока не нужно, но есть друзья и знакомые, кому интересна недвижимость, расскажите им обо мне: по реферальной программе вознаграждение за рекомендацию от 50 тысяч ₽.</div><button type="button" class="cp">Скопировать</button></div>
+</section>
+<section id="rev"><h2>6. Ответы на отзывы</h2><p class="mut">Отвечайте на каждый отзыв в течение пары дней: карты это учитывают, а люди читают ответы не меньше самих отзывов.</p>
+<h3 style="margin-top:22px">На хорошие отзывы</h3>
+<div class="card"><div class="tx">Спасибо за отзыв! Мне очень приятно, что разбор помог увидеть понятный план. Если появятся вопросы по вариантам, пишите, разберём вместе.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Благодарю за тёплые слова! Рада, что смогли начать с той суммы, которая вам комфортна. Шаг за шагом, и капитал растёт.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Спасибо, что нашли время написать. Для меня важно, чтобы решение всегда оставалось за вами, и приятно, что вы это почувствовали.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Спасибо за доверие! Буду рада помочь и вашим близким: расскажите им о реферальной программе, за рекомендацию положено вознаграждение.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Спасибо за отзыв! Хорошо, что получилось разобраться онлайн, без поездок. Сохраните мой номер, буду на связи на следующих шагах.</div><button type="button" class="cp">Скопировать</button></div>
+<h3 style="margin-top:22px">На плохие отзывы</h3><p class="mut">Спокойно, без спора в комментариях, и с приглашением продолжить разговор лично.</p>
+<div class="card"><div class="tx">Мне жаль, что у вас осталось такое впечатление. Хочу разобраться в ситуации: напишите мне, пожалуйста, в Telegram @julia_broker08 или позвоните +7 960 056-20-19.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Спасибо, что написали прямо. Я не обещаю доход и всегда говорю об этом заранее: рынок меняется, и каждый вариант мы разбираем отдельно. Давайте обсудим вашу ситуацию лично, напишите мне.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Понимаю ваше недовольство. Если вам показалось, что я не уделила вам достаточно времени, давайте это исправим: позвоните мне +7 960 056-20-19, спокойно всё обсудим.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Жаль, что подобранные варианты вам не подошли. Подбор всегда идёт под цель и сумму, и иногда с первого раза не попадаем. Напишите мне, что для вас важно, и я посмотрю ещё раз.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><div class="tx">Я не нашла вашего обращения в своей истории. Если вы писали мне под другим именем, напишите в Telegram @julia_broker08, обязательно разберусь.</div><button type="button" class="cp">Скопировать</button></div>
+<div class="card"><span class="pl">Просьба об отзыве клиенту</span><div class="tx">Здравствуйте! Спасибо, что доверились мне. Если наш разбор был полезен, оставьте, пожалуйста, пару слов обо мне на Яндекс Картах: так другим людям проще решиться на первый шаг. Это займёт минуту.</div><button type="button" class="cp">Скопировать</button></div>
+</section>
+<section id="photo"><h2>7. Что сфотографировать</h2><div class="card"><ul class="dots"><li>Ваш портрет в деловом стиле, на фоне города или новостроек. Его поставьте главным фото.</li><li>Вы на объекте: у входа в жилой комплекс, в паркинге или во дворе новостройки.</li><li>Рабочее место: ноутбук, планировки, блокнот с расчётами (без личных данных клиентов).</li><li>Виды новостроек, которые вы предлагаете, снятые вами (лучше 2-3 разных города или комплекса).</li><li>Небольшие объекты: кладовая или машиноместо, чтобы было видно, с чего можно начать.</li><li>Земельный участок, если есть с чем показать направление «1 гектар».</li><li>Вы на онлайн-консультации у ноутбука: так видно, что работаете по всей России.</li></ul></div><p class="mut">Фото лучше горизонтальные, при дневном свете, без чужих лиц и номеров документов. Карточки с фото люди открывают заметно чаще.</p></section>
+</main>
+<script>document.addEventListener("click",function(ev){var b=ev.target.closest(".cp");if(!b)return;var el=b.previousElementSibling;var t=el?el.innerText.trim():"";function ok(){b.textContent="Скопировано";b.classList.add("ok");setTimeout(function(){b.textContent="Скопировать";b.classList.remove("ok")},1800)}function fb(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(x){}document.body.removeChild(a)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}});</script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"julia-broker-invest",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</body>
+</html>
