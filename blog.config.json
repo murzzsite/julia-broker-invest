@@ -1,0 +1,40 @@
+{
+  "siteName": "Юлия Белослудцева, инвест-брокер",
+  "siteUrl": "https://juliabroker.ru",
+  "lang": "ru",
+  "repo": "murzzsite/julia-broker-invest",
+  "ref": "8VDT8AYNML",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Разборы сделок с новостройками и вопросы, которые стоит проверить до покупки",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Юлия Белослудцева",
+    "jobTitle": "инвест-брокер по новостройкам",
+    "type": "Person"
+  },
+  "ctaTitle": "Разобрать вашу ситуацию",
+  "ctaText": "Разбор и индивидуальная консультация стоят 1 000 ₽. Посмотрим на ваш бюджет, цель и посильный платёж. Решение остаётся за вами.",
+  "ctaButton": "Записаться на разбор",
+  "ctaUrl": "/#form",
+  "disclaimer": "Материал носит информационный характер и не является индивидуальной инвестиционной рекомендацией. Доходность не гарантируется. Условия ипотеки и налоги зависят от конкретной ситуации.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "6e96fd79f30a00111808cc4e4fa0e46a",
+  "previewSecret": "6957864883798293",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
