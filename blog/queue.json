@@ -1,17 +1,14 @@
 {
   "site": "https://juliabroker.ru",
   "updated": "2026-12-07",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "keys-studiya-domodedovo-prodazha",
-      "path": "articles/keys-studiya-domodedovo-prodazha.md",
       "title": "Студия в новостройке у Домодедово: покупка, три года ипотеки и продажа",
-      "description": "Студия у Домодедово: куплена в 2023 году за 4 080 000 ₽, продана в 2026 за 6 700 000 ₽. Разбираю, что осталось на руках и что проверить перед такой сделкой.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://juliabroker.ru/blog/preview/f7602c861967/keys-studiya-domodedovo-prodazha/"
+      "date": "2026-12-14"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "keys-novostroyka-maykop-bez-vznosa",
