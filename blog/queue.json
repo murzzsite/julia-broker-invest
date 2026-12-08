@@ -1,8 +1,18 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "awaiting": [],
   "scheduled": [
+    {
+      "slug": "keys-kurortnaya-kvartira-anapa",
+      "title": "Курортная квартира в Анапе без взноса: аренда через управляющую компанию",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "keys-semeynaya-ipoteka-kazan",
+      "title": "Семейная ипотека в Казани: сделка за неделю до смены правил",
+      "date": "2026-12-17"
+    },
     {
       "slug": "keys-studiya-domodedovo-prodazha",
       "title": "Студия в новостройке у Домодедово: покупка, три года ипотеки и продажа",
@@ -10,6 +20,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "keys-semeynaya-ipoteka-kommunarka",
+      "title": "Семейная ипотека в Коммунарке: что стало с квартирой за три года",
+      "url": "https://juliabroker.ru/blog/keys-semeynaya-ipoteka-kommunarka/",
+      "date": "2026-12-08"
+    },
     {
       "slug": "keys-novostroyka-maykop-bez-vznosa",
       "title": "Новостройка в Майкопе без первоначального взноса: разбор сделки одной семьи",
