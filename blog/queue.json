@@ -1,6 +1,6 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "awaiting": [],
   "scheduled": [
     {
@@ -12,14 +12,15 @@
       "slug": "keys-semeynaya-ipoteka-kazan",
       "title": "Семейная ипотека в Казани: сделка за неделю до смены правил",
       "date": "2026-12-17"
-    },
-    {
-      "slug": "keys-studiya-domodedovo-prodazha",
-      "title": "Студия в новостройке у Домодедово: покупка, три года ипотеки и продажа",
-      "date": "2026-12-14"
     }
   ],
   "published": [
+    {
+      "slug": "keys-studiya-domodedovo-prodazha",
+      "title": "Студия в новостройке у Домодедово: покупка, три года ипотеки и продажа",
+      "url": "https://juliabroker.ru/blog/keys-studiya-domodedovo-prodazha/",
+      "date": "2026-12-14"
+    },
     {
       "slug": "keys-semeynaya-ipoteka-kommunarka",
       "title": "Семейная ипотека в Коммунарке: что стало с квартирой за три года",
