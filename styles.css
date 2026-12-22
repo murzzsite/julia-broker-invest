@@ -249,3 +249,8 @@ details p{margin:0 0 18px;color:#2b3b52;max-width:42em}
   #stairs .blk.rise,.ref__link,.pick.swap{animation:none}
   .js .sc-el,.step{transition:none}
 }
+
+/* Ссылка на отдельную страницу заказа и адаптация расширенной навигации. */
+.order-entry{margin:0 0 18px;font-weight:600;color:var(--teal)}
+@media (min-width:981px) and (max-width:1240px){.header__in{gap:16px}.nav{gap:14px;font-size:15px}}
+@media (min-width:981px) and (max-width:1090px){.nav{display:none}.header__in{justify-content:space-between}}
