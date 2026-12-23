@@ -5,6 +5,7 @@ slug: "sravnit-novostroyki"
 category: "Покупка новостройки"
 status: approved
 notified: true
+date: 2026-12-30
 ---
 
 ## Составьте карточку объекта

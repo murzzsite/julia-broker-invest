@@ -5,6 +5,7 @@ slug: "budget-pered-ipotekoy"
 category: "Покупка новостройки"
 status: approved
 notified: true
+date: 2026-12-24
 ---
 
 ## Начинайте с доходов и обязательств

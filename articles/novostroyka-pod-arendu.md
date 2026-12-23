@@ -5,6 +5,7 @@ slug: "novostroyka-pod-arendu"
 category: "Покупка новостройки"
 status: approved
 notified: true
+date: 2026-12-27
 ---
 
 ## Сначала цель и тип жильца
