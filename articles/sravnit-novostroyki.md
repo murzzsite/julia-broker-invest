@@ -4,6 +4,7 @@ description: "Для каждого объекта запишите адрес, 
 slug: "sravnit-novostroyki"
 category: "Покупка новостройки"
 status: draft
+notified: true
 ---
 
 ## Составьте карточку объекта

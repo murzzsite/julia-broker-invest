@@ -1,7 +1,32 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-22",
-  "awaiting": [],
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "budget-pered-ipotekoy",
+      "path": "articles/budget-pered-ipotekoy.md",
+      "title": "Бюджет семьи перед ипотекой: как сравнивать варианты новостроек",
+      "description": "Подбор квартиры удобнее начинать с семейного бюджета. Бюджет семьи перед ипотекой: как сравнивать варианты новостроек.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://juliabroker.ru/blog/preview/3eefc42b647d/budget-pered-ipotekoy/"
+    },
+    {
+      "slug": "novostroyka-pod-arendu",
+      "path": "articles/novostroyka-pod-arendu.md",
+      "title": "Квартира под аренду: какие расходы считать до покупки новостройки",
+      "description": "Квартиры у транспортных узлов, учебных заведений и деловых районов могут решать разные задачи. Квартира под аренду: какие расходы считать до покупки новостройки.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://juliabroker.ru/blog/preview/5f1457ca0f45/novostroyka-pod-arendu/"
+    },
+    {
+      "slug": "sravnit-novostroyki",
+      "path": "articles/sravnit-novostroyki.md",
+      "title": "Как сравнить две новостройки: чек-лист для покупателя",
+      "description": "Для каждого объекта запишите адрес, планировку, площадь, дату предполагаемой передачи, наличие отделки и транспорт рядом. Как сравнить две новостройки: чек-лист для покупателя.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://juliabroker.ru/blog/preview/8f860220a727/sravnit-novostroyki/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {

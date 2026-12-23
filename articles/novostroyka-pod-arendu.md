@@ -4,6 +4,7 @@ description: "Квартиры у транспортных узлов, учеб�
 slug: "novostroyka-pod-arendu"
 category: "Покупка новостройки"
 status: draft
+notified: true
 ---
 
 ## Сначала цель и тип жильца

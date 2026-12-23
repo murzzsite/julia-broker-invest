@@ -4,6 +4,7 @@ description: "Подбор квартиры удобнее начинать с �
 slug: "budget-pered-ipotekoy"
 category: "Покупка новостройки"
 status: draft
+notified: true
 ---
 
 ## Начинайте с доходов и обязательств
