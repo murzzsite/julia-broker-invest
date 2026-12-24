@@ -3,7 +3,7 @@ title: "Бюджет семьи перед ипотекой: как сравни
 description: "Подбор квартиры удобнее начинать с семейного бюджета. Бюджет семьи перед ипотекой: как сравнивать варианты новостроек."
 slug: "budget-pered-ipotekoy"
 category: "Покупка новостройки"
-status: approved
+status: published
 notified: true
 date: 2026-12-24
 ---

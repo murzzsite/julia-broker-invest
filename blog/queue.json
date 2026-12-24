@@ -1,13 +1,8 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "budget-pered-ipotekoy",
-      "title": "Бюджет семьи перед ипотекой: как сравнивать варианты новостроек",
-      "date": "2026-12-24"
-    },
     {
       "slug": "novostroyka-pod-arendu",
       "title": "Квартира под аренду: какие расходы считать до покупки новостройки",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "budget-pered-ipotekoy",
+      "title": "Бюджет семьи перед ипотекой: как сравнивать варианты новостроек",
+      "url": "https://juliabroker.ru/blog/budget-pered-ipotekoy/",
+      "date": "2026-12-24"
+    },
     {
       "slug": "keys-kurortnaya-kvartira-anapa",
       "title": "Курортная квартира в Анапе без взноса: аренда через управляющую компанию",
