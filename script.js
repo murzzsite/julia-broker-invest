@@ -184,9 +184,19 @@ const BOT_LINK = 'https://t.me/Julia_broker_bot';
     fd.forEach((v, k) => { payload[k] = v; });
     if (payload._gotcha) return;
     msg.classList.remove('err');
-    if (!String(payload.name || '').trim() || !String(payload.contact || '').trim()) { msg.textContent = 'Заполните имя и контакт'; msg.classList.add('err'); return; }
+    const contact = String(payload.contact || '').trim();
+    if (!String(payload.name || '').trim() || !contact) { msg.textContent = 'Заполните имя и контакт'; msg.classList.add('err'); return; }
+    const phone = contact.replace(/[\s()-]/g, '');
+    const telegram = /^(?:@|(?:https?:\/\/)?t\.me\/)([a-z][a-z0-9_]{3,31})\/?$/i.exec(contact);
+    if (!/^\+?[0-9]{8,15}$/.test(phone) && !telegram) {
+      msg.textContent = 'Укажите телефон с кодом или имя пользователя Telegram, например @username';
+      msg.classList.add('err');
+      form.elements.contact.focus();
+      return;
+    }
     if (!payload.consent) { msg.textContent = 'Нужно согласие на обработку персональных данных'; msg.classList.add('err'); return; }
     delete payload.consent;
+    payload.contact = telegram ? '@' + telegram[1] : contact;
     payload.source = 'Юлия Белослудцева, инвест-брокер - лендинг';
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
