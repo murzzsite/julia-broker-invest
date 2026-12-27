@@ -1,13 +1,8 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "novostroyka-pod-arendu",
-      "title": "Квартира под аренду: какие расходы считать до покупки новостройки",
-      "date": "2026-12-27"
-    },
     {
       "slug": "sravnit-novostroyki",
       "title": "Как сравнить две новостройки: чек-лист для покупателя",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "novostroyka-pod-arendu",
+      "title": "Квартира под аренду: какие расходы считать до покупки новостройки",
+      "url": "https://juliabroker.ru/blog/novostroyka-pod-arendu/",
+      "date": "2026-12-27"
+    },
     {
       "slug": "budget-pered-ipotekoy",
       "title": "Бюджет семьи перед ипотекой: как сравнивать варианты новостроек",
