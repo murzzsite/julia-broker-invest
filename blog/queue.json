@@ -1,15 +1,15 @@
 {
   "site": "https://juliabroker.ru",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "sravnit-novostroyki",
       "title": "Как сравнить две новостройки: чек-лист для покупателя",
+      "url": "https://juliabroker.ru/blog/sravnit-novostroyki/",
       "date": "2026-12-30"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "novostroyka-pod-arendu",
       "title": "Квартира под аренду: какие расходы считать до покупки новостройки",
