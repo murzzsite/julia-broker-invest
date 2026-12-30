@@ -1,4 +1,27 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/8VDT8AYNML';
+
+// Add the label of the published link, never raw visitor parameters.
+function withChecklistSource(lead) {
+  if (typeof URLSearchParams !== 'function') return lead;
+  const params = new URLSearchParams(location.search);
+  const one = key => params.getAll(key).length === 1 ? params.get(key) : '';
+  if (one('utm_campaign') !== 'start27') return lead;
+  const labels = new Map([
+    ["max_1/channel", "MAX · Казань Новости Афиша · Куда сходить?"],
+    ["max_2/channel", "MAX · Казань 1"],
+    ["max_3/channel", "MAX · КАЗАНЬ НОВОСТИ"],
+    ["max_4/channel", "MAX · Недвижимость · новости и обзоры"],
+    ["max_5/channel", "MAX · Про Недвижимость"],
+    ["qr/offline", "QR-код"],
+    ["vk/post", "ВКонтакте"],
+    ["partner/referral", "Партнёр"],
+    ["maps/profile", "Карты"],
+    ["message/reply", "Личное сообщение"],
+    ["checklist/referral", "Памятка без метки площадки"]
+  ]);
+  const channel = labels.get(one('utm_source') + '/' + one('utm_medium'));
+  return channel ? { ...lead, 'Метка источника': channel } : lead;
+}
 // Ссылка на бота-игру (гайд). После переноса бота на аккаунт клиента поменять только здесь.
 const BOT_LINK = 'https://t.me/Julia_broker_bot';
 
@@ -204,7 +227,7 @@ const BOT_LINK = 'https://t.me/Julia_broker_bot';
       const resp = await fetch(LEAD_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify(withChecklistSource(payload)),
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Отправлено';
