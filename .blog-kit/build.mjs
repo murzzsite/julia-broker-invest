@@ -139,7 +139,49 @@ function loadChrome() {
 loadChrome();
 const theme = CFG.theme || {};
 
+// Use each published article’s cover unless the author supplied a separate image.
+const LINK_COVERS = {
+  "/blog/": [
+    "share-e35e6da666a9.png",
+    "Как сравнивать новостройки"
+  ],
+  "/blog/sravnit-novostroyki/": [
+    "share-6ee93b38f01f.png",
+    "Как сравнить две новостройки перед покупкой"
+  ],
+  "/blog/novostroyka-pod-arendu/": [
+    "share-ef3ee03c0ff6.png",
+    "Какие расходы учесть для квартиры под аренду"
+  ],
+  "/blog/budget-pered-ipotekoy/": [
+    "share-b6830bf2bdb4.png",
+    "Как сопоставить ипотеку и семейный бюджет"
+  ],
+  "/blog/keys-kurortnaya-kvartira-anapa/": [
+    "share-f22ee6ae9df0.png",
+    "Как устроена сдача квартиры через управляющую компанию в Анапе"
+  ],
+  "/blog/keys-semeynaya-ipoteka-kazan/": [
+    "share-5fd294f56ae4.png",
+    "Как прошла сделка по семейной ипотеке в Казани"
+  ],
+  "/blog/keys-studiya-domodedovo-prodazha/": [
+    "share-6fd10025d3a2.png",
+    "Как покупали и продавали студию у Домодедово"
+  ],
+  "/blog/keys-semeynaya-ipoteka-kommunarka/": [
+    "share-fb5f672b6e84.png",
+    "Квартира в Коммунарке через три года после покупки"
+  ],
+  "/blog/keys-novostroyka-maykop-bez-vznosa/": [
+    "share-c0aea324b08f.png",
+    "Как семья покупала новостройку в Майкопе"
+  ]
+};
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  const previewOnly = (robots || "").includes("noindex");
+  const cover = !ogImage && !previewOnly && canonical && canonical.startsWith(SITE + "/blog/")
+    ? (LINK_COVERS[canonical.slice(SITE.length)] || LINK_COVERS["/blog/"]) : null;
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +196,10 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">` : cover ? `<meta property="og:image" content="${SITE}/images/blog-covers/${cover[0]}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(cover[1])}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} - блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
