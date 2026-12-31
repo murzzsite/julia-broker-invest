@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Расстановка мебели в спальне по размерам комнаты</title>
+<meta name="description" content="Проверьте планировку спальни до просмотра квартиры. Задайте размеры комнаты, кровати и шкафа и посмотрите, сколько места останется для прохода.">
+<link rel="canonical" href="https://juliabroker.ru/planirovka.html">
+<meta property="og:title" content="Встанет ли кровать в новой спальне?">
+<meta property="og:description" content="Схема по размерам комнаты. Сравните два варианта расстановки и сохраните замеры для просмотра.">
+<meta property="og:url" content="https://juliabroker.ru/planirovka.html">
+<meta property="og:image" content="https://juliabroker.ru/site-share-69141a7962ad.png">
+<link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;650;750&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(1180px,93%);background:#f3f6f8;color:#14233a;font:16px/1.5 'Golos Text','Segoe UI',sans-serif;--sea:#126b62;--ink:#14233a}
+a{color:inherit;text-underline-offset:4px}button,input{color:inherit;font:inherit}button{cursor:pointer}header,footer,.row,.end{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid #c9d4db}header a:first-child{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none}header svg{width:32px;height:32px}h1,h2,.metric b{font-family:'Inter Tight','Segoe UI',sans-serif;line-height:1.04;letter-spacing:-.03em}
+h1{font-size:clamp(34px,4.4vw,62px);font-weight:750;margin:34px 0 12px;text-wrap:balance}.lead{color:#425770;max-width:71ch;font-size:clamp(16px,1.55vw,20px);margin:0 0 26px}
+.workspace{display:grid;grid-template-columns: minmax(0,1.55fr) minmax(330px,1fr);background:#fff;border-radius:22px;overflow:hidden;border:1px solid #d5dce5}
+.plan{padding:22px 24px;min-width:0;background-color:#f6faf9;background-image:linear-gradient(to right,#3770650a 1px,transparent 1px),linear-gradient(to bottom,#3770650a 1px,transparent 1px);background-size:22px 22px;display:flex;flex-direction:column}
+figure{margin:0;flex:1;display:grid;align-content:center}#scheme{display:block;width:100%;height:auto;max-height:362px}figcaption{text-align:center;color:#435369;font-size:14px}
+.board{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #bbd0cc;margin-top:16px;padding-top:16px;gap:8px}.metric b{color:var(--sea);font-size:clamp(26px,3vw,40px);font-weight:650;display:block;font-variant-numeric:tabular-nums}.metric{font-size:15px}.metric.bad b,#alert{color:#923714}#alert{margin:8px 0 0}#alert:empty{display:none}
+.settings{border-left:1px solid #d5dce5;padding:26px 30px;display:grid;gap:17px;align-content:center}.settings h2{font-size:25px;margin:0}.reset{font-size:14px;text-decoration:underline;text-underline-offset:4px;background:none;border:0;padding:7px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair label{display:grid;gap:6px;min-width:0;font-size:14px;font-weight:500;align-content:end}.pair input{min-width:0;width:100%;font-size:20px;line-height:1.25;font-weight:600;padding:11px 12px;background:#fff;border:1px solid #aebcc7;border-radius:9px;font-variant-numeric:tabular-nums}
+input[aria-invalid=true]{border-color:#923714}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #cf8505;outline-offset:3px}
+#rotate{background:#e2f1ed;border:0;border-radius:9px;color:#0f5a51;font-weight:600;padding:11px 12px;width:100%;min-height:48px;line-height:1.25}
+.small{color:#495e75;font-size:14px;margin:0}.tools{display:flex;flex-wrap:wrap;gap:9px;margin:19px 0}.tools button{background:transparent;border:1px solid #a5b7c3;border-radius:30px;padding:10px 19px;font-weight:500}
+.end{margin:38px 0 26px;align-items:flex-start}.end h2{font-size:clamp(25px,3.2vw,40px);margin:0 0 10px}.end p{max-width:62ch;margin:0 0 8px}
+.cta{display:inline-block;background:var(--ink);border-radius:40px;padding:15px 24px;text-decoration:none;color:#fff;font-weight:600;text-align:center}.price{margin-top:8px;font-size:14px;text-align:center;color:#435369}
+footer{padding:19px 0 30px;border-top:1px solid #c9d4db;font-size:14px}
+#answer{white-space:pre-line;margin:0;overflow-wrap:anywhere}button:disabled{opacity:.55;cursor:default}
+@media(max-width:800px){.workspace{grid-template-columns:1fr}.settings{border:0;border-top:1px solid #d5dce5;padding:20px;gap:13px}.plan{padding:16px 14px}#scheme{max-height:305px}h1{margin-top:22px}.lead{margin-bottom:20px}.metric{font-size:14px}.end{margin-top:24px}.end>div:last-child,.cta{width:100%}header{font-size:14px;gap:8px;padding:15px 0}header a:first-child{gap:6px}header svg{width:24px;height:24px}}
+@media(max-width:420px){.pair{gap:10px}.settings{padding:16px}.tools button{padding:10px 13px}.settings h2{font-size:21px}.pair label{font-size:13px}#scheme{min-height:180px}}
+@media print{body{width:100%;background:#fff}.tools,#answer,.reset,header a:last-child,footer,.cta,#rotate,.price{display:none}.workspace{display:block}.settings{display:flex;padding:7px 0;border:0;flex-wrap:wrap}.pair{display:flex;gap:10px}.pair input{width:90px;padding:2px}.plan{padding:0}h1{font-size:32px;margin:12px 0}.end{margin:18px 0}#scheme{height:305px}.workspace{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><header><a href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 3H29V29H20M12 29H3V3M18 3V14H29" fill="none" stroke="#146d63" stroke-width="4"/><path d="M12 29V21A8 8 0 0 1 20 29" fill="none" stroke="#146d63"/></svg>Юлия Белослудцева</a><a href="./">На главную</a></header>
+<main><h1>Встанет ли кровать в новой спальне?</h1>
+<p class="lead">Возьмите с плана длину стен и добавьте размеры своей мебели. Посмотрите, сколько места останется по бокам кровати и перед шкафом.</p>
+<noscript>Чтобы пересчитать размеры и построить схему, включите JavaScript в браузере.</noscript>
+<section class="workspace" aria-label="Расстановка мебели">
+<div class="plan"><figure><svg id="scheme" viewBox="0 0 580 368" role="img" aria-label="Вид спальни сверху"></svg>
+<figcaption id="caption">Изголовье у верхней стены, шкаф напротив</figcaption></figure>
+<div aria-live="polite" aria-atomic="true"><div class="board"><div class="metric"><b id="side">—</b><span id="sideLabel">С каждой стороны</span></div><div class="metric"><b id="front">—</b><span id="frontLabel">Перед шкафом</span></div></div><p id="alert"></p></div></div>
+<div class="settings"><div class="row"><h2>Размеры в см</h2><button class="reset" id="reset">Вернуть пример</button></div>
+<div class="pair"><label>Ширина комнаты<input id="w" type="number" inputmode="numeric" min="100" max="1500" value="320"></label><label>Длина комнаты<input id="h" type="number" inputmode="numeric" min="100" max="1500" value="410"></label></div>
+<div class="pair"><label>Ширина кровати<input id="bw" type="number" inputmode="numeric" min="40" max="450" value="174"></label><label>Длина кровати<input id="bh" type="number" inputmode="numeric" min="60" max="450" value="215"></label></div>
+<div class="pair"><label>Глубина шкафа<input id="d" type="number" inputmode="numeric" min="0" max="200" value="60"></label><label>Выступ дверцы<input id="door" type="number" inputmode="numeric" min="0" max="150" value="50"></label></div>
+<button id="rotate">↻ &nbsp; Сравнить у другой стены</button>
+<p class="small">Укажите габариты каркаса вместе с изголовьем. Для шкафа-купе оставьте выступ дверцы равным нулю. Пример можно изменить.</p>
+</div></section>
+<div class="tools"><button id="copy">Скопировать расчёт</button><button id="print">Печать</button></div><p id="answer" role="status"></p>
+<div class="end"><div><h2>Что проверить на просмотре</h2><p>На схеме кровать стоит по центру, шкаф занимает противоположную стену. Пунктир показывает, до какой линии доходит открытая дверца. Пространство до этой линии остаётся для движения.</p><p>Сверьте размеры после отделки. Отметьте окно, батарею, выступы и ход входной двери. Пройдите в комнате от двери до окна и проверьте, где встанут тумбы. Схема этих деталей не учитывает.</p></div>
+<div><a class="cta" href="./#form" target="_blank" rel="noopener noreferrer">Обсудить планировку с Юлией</a><div class="price">Индивидуальный разбор · 1 000 ₽</div></div></div>
+</main><footer><a href="./blog/sravnit-novostroyki/">Как сравнить две новостройки</a><a href="./privacy.html">Политика конфиденциальности</a></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const fields=['w','h','bw','bh','d','door'].map(el);
+let rotated=false, summary='';
+const cm=n=>String(n).replace('.',',')+' см';
+function update(){
+ const [width,height,bw,bh,d,door]=fields.map(x=>x.valueAsNumber);
+ const w=rotated?height:width,h=rotated?width:height;
+ el('answer').textContent='';el('alert').textContent='';
+ fields.forEach(x=>x.setAttribute('aria-invalid',String(x.value===''||!x.validity.valid)));
+ let bad=fields.find(x=>x.getAttribute('aria-invalid')==='true');
+ if(!bad&&d===0&&door>0){bad=el('door');bad.setAttribute('aria-invalid','true')}
+ el('copy').disabled=el('print').disabled=!!bad;
+ if(bad){
+  el('scheme').replaceChildren();el('scheme').setAttribute('aria-label','Проверьте размеры');el('side').textContent=el('front').textContent='—';el('caption').textContent='Уточните размеры для схемы';
+  el('alert').textContent=bad===el('door')&&d===0?'Без шкафа укажите нулевой выступ дверцы.':bad.parentElement.firstChild.textContent+' — целое число от '+bad.min+' до '+bad.max+' см.';return
+ }
+ const a=(w-bw)/2,b=h-bh-d-door;
+ el('side').textContent=cm(Math.abs(a<0?a*2:a));el('sideLabel').textContent=a<0?'Не хватает по ширине':'С каждой стороны';
+ el('front').textContent=cm(Math.abs(b));el('frontLabel').textContent=b<0?'Не хватает по длине':d===0?'До стены':door?'До открытой дверцы':'Перед шкафом';
+ el('side').parentElement.classList.toggle('bad',a<=0);el('front').parentElement.classList.toggle('bad',b<=0);
+ const caption='Изголовье у стены '+cm(w)+(d?', шкаф напротив':', без шкафа');
+ el('caption').textContent=caption;
+ el('alert').textContent=a<0||b<0?'Места не хватает. Измените размеры или проверьте вторую стену.':a===0||b===0?'В одном из направлений нет свободного места.':'';
+ const scale=Math.min(455/Math.max(w,bw),266/Math.max(h,bh+d+door));
+ const W=w*scale,H=h*scale,B=bw*scale,L=bh*scale,D=d*scale,E=door*scale;
+ const x=290-W/2,y=57,left=290-B/2,foot=y+L,bottom=y+H-D,edge=bottom-E;
+ const rect=(x,y,w,h,r,fill,line)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'" stroke="'+line+'" stroke-width="1.8"/>';
+ const line=(x,y,x2,y2,c,dash='')=>'<path d="M'+x+' '+y+' L'+x2+' '+y2+'" stroke="'+c+'" stroke-width="2" stroke-dasharray="'+dash+'"/>';
+ const text=(x,y,label,c='#14233a')=>'<text x="'+x+'" y="'+y+'" font-size="21" font-family="Golos Text,Segoe UI,sans-serif" font-weight="600" text-anchor="middle" fill="'+c+'">'+label+'</text>';
+ let draw=rect(x,y,W,H,1,'#fff','#182e46')+line(x,y-12,x+W,y-12,'#708495')+line(x,y-17,x,y-7,'#708495')+line(x+W,y-17,x+W,y-7,'#708495')+text(290,y-22,cm(w));
+ draw+='<g transform="translate('+(x-21)+' '+(y+H/2)+') rotate(-90)">'+text(0,0,cm(h))+'</g>';
+ if(d){draw+=rect(x,bottom,W,D,0,'#f8e6bf','#ad7222');for(let i=1;i<4;i++)draw+=line(x+W*i/4,bottom,x+W*i/4,y+H,'#bc9148');
+ if(door)draw+=rect(x,edge,W,E,0,'#fff1c955','none')+line(x,edge,x+W,edge,b<0?'#ab4220':'#ad7222','6 5')}
+ draw+=rect(left,y,B,L,5,a<0||b<0?'#f8d4cacc':'#dceeea',a<0||b<0?'#ab4220':'#146d63');
+ if(B>45&&L>30){for(let i=0;i<2;i++)draw+=rect(left+B*(.07+i*.46),y+L*.055,B*.4,L*.19,5,'#fff','#619e95');draw+=line(left,y+L*.31,left+B,y+L*.31,'#619e95')}
+ if(B>118&&L>70)draw+=text(290,y+L*.65,'Кровать','#146d63');
+ if(a>0&&a*scale>12)draw+=line(x+3,y+L/2,left-3,y+L/2,'#238177','4 3')+line(290+B/2+3,y+L/2,x+W-3,y+L/2,'#238177','4 3');
+ if(b>0)draw+=line(290,foot,290,edge,'#238177','4 3');
+ el('scheme').innerHTML=draw;
+ summary='Комната '+width+' × '+height+' см. Кровать '+bw+' × '+bh+' см. Глубина шкафа '+cm(d)+', выступ дверцы '+cm(door)+'. '+caption+'. '+el('sideLabel').textContent+' '+el('side').textContent+'. '+el('frontLabel').textContent+' '+el('front').textContent+'.';
+ el('scheme').setAttribute('aria-label',summary)
+}
+fields.forEach(x=>x.addEventListener('input',update));
+el('rotate').onclick=()=>{rotated=!rotated;update()};
+el('reset').onclick=()=>{fields.forEach(x=>x.value=x.defaultValue);rotated=false;update()};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(summary);el('answer').textContent='Расчёт скопирован.'}catch{el('answer').textContent=summary}};
+el('print').onclick=()=>window.print();update()
+</script></body></html>
